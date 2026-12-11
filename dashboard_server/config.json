@@ -1,0 +1,27 @@
+{
+  "host": "0.0.0.0",
+  "port": 8099,
+  "city_name": "台北",
+  "latitude": 25.0330,
+  "longitude": 121.5654,
+  "weather_cache_minutes": 15,
+  "calendar_ics_urls": [],
+  "todos": [
+    "試用 KOReader 閱讀 EPUB / PDF",
+    "設定 Wi-Fi 讓電子紙看板離線自動更新",
+    "在 config.json 填入你的行事曆 ICS 或 Home Assistant"
+  ],
+  "home_assistant": {
+    "enabled": false,
+    "url": "http://homeassistant.local:8123",
+    "token": "",
+    "entities": [
+      {"entity_id": "sensor.living_room_temperature", "label": "客廳溫度"},
+      {"entity_id": "sensor.living_room_humidity", "label": "客廳濕度"},
+      {"entity_id": "light.desk_lamp", "label": "書桌檯燈"},
+      {"entity_id": "climate.bedroom", "label": "臥室冷氣"}
+    ]
+  },
+  "footer_note": "Readmoo E60QP2 E-Ink Dashboard · 輕觸螢幕開啟選單"
+}
+

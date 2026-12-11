@@ -1,0 +1,18 @@
+# 原廠分區備份與拆包檔（含裝置專屬校準資料、序號與讀墨專有韌體，請勿上傳）
+backups/
+
+# 開機／Recovery 二進位映像檔
+images/
+
+# 第三方大型檔案與編譯產物
+apks/
+tools/
+eink_dash_app/build/
+eink_dash_app/debug.keystore
+
+# 偵測紀錄（含裝置序號）與暫存預覽圖
+*.log
+dashboard_server/preview.png
+__pycache__/
+*.pyc
+
